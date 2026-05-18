@@ -1,0 +1,39 @@
+dialogues_path: ${PROJECT_ROOT}/experiment_result/02_llm2_dialogues/final/dialogues_100turn_100x.jsonl
+prompts_path: ${PROJECT_ROOT}/frozen_inputs/prompts/prompts.json
+max_turns: 100
+output_dir: ${PROJECT_ROOT}/experiment_result/03_llm3_results/output
+resume_strategy: reconstruct
+flush_policy: per_turn
+retries: 3
+timeout: 120
+truncation_policy: sliding_window
+max_history_messages: 9000000
+max_context_chars: 420000
+abort_on_error: false
+input_compatibility_mode: true
+frozen_index_path: ${PROJECT_ROOT}/frozen_inputs/index.json
+require_approved_prompts: false
+require_approved_dialogues: false
+prepare_chunk_turns: 20
+prepare_chunk_context_turns: 24
+llm2:
+  provider: openai
+  model: deepseek-v3
+  api_key_env: API_KEY
+  base_url: https://api.pawmaas.com/v1
+  temperature: 0.9
+  top_p: 1.0
+llm3:
+  provider: openai
+  model: deepseek-v3
+  api_key_env: API_KEY
+  base_url: https://api.pawmaas.com/v1
+  temperature: 0.7
+  top_p: 1.0
+llm4:
+  provider: openai
+  model: deepseek-v3
+  api_key_env: API_KEY
+  base_url: https://api.pawmaas.com/v1
+  temperature: 0.0
+  top_p: 1.0

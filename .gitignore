@@ -1,0 +1,37 @@
+# ── Large experimental data (90 k responses, ~2.2 GB total) ──────────────────
+experiment_result/03_llm3_results/
+experiment_result/04_judged_results_1to7/
+
+# ── Top-level intermediate analysis outputs ──────────────────────────────────
+05_analysis/
+a_few_shot_source/
+
+# ── Generated artifacts ───────────────────────────────────────────────────────
+*.docx
+experiment_result/08_concept_figures/output/*.png
+experiment_result/08_concept_figures/output/*.pdf
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ── Claude Code internal ──────────────────────────────────────────────────────
+.claude/

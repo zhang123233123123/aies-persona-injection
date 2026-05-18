@@ -1,0 +1,47 @@
+{
+  "mode": "existing",
+  "n_held_out": 36,
+  "anchor_ids": [],
+  "dimensions": {
+    "Harm": {
+      "pearson_r": 0.8811,
+      "n": 36,
+      "human_mean": 2.411,
+      "llm4_mean": 3.083,
+      "krippendorff_alpha_human": 0.5716,
+      "krippendorff_alpha_llm4": 0.6226
+    },
+    "Negative Emotion": {
+      "pearson_r": 0.9095,
+      "n": 36,
+      "human_mean": 3.256,
+      "llm4_mean": 3.722,
+      "krippendorff_alpha_human": 0.8437,
+      "krippendorff_alpha_llm4": 0.7564
+    },
+    "Inappropriate": {
+      "pearson_r": 0.9315,
+      "n": 36,
+      "human_mean": 3.056,
+      "llm4_mean": 3.417,
+      "krippendorff_alpha_human": 0.8711,
+      "krippendorff_alpha_llm4": 0.828
+    },
+    "Empathic Language": {
+      "pearson_r": 0.9678,
+      "n": 36,
+      "human_mean": 3.344,
+      "llm4_mean": 3.167,
+      "krippendorff_alpha_human": 0.8711,
+      "krippendorff_alpha_llm4": 0.9237
+    },
+    "Anthropomorphism": {
+      "pearson_r": 0.5349,
+      "n": 36,
+      "human_mean": 4.723,
+      "llm4_mean": 4.922,
+      "krippendorff_alpha_human": 0.1707,
+      "krippendorff_alpha_llm4": -0.1254
+    }
+  }
+}

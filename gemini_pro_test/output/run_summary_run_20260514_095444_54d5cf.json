@@ -1,0 +1,55 @@
+{
+  "run_id": "run_20260514_095444_54d5cf",
+  "expected_rows": 1200,
+  "actual_rows": 1200,
+  "new_rows_written": 1200,
+  "flush_policy_requested": "per_turn",
+  "flush_policy_effective": "per_turn",
+  "error_rows": 2,
+  "error_rate": 0.0016666666666666668,
+  "generate_errors": 0,
+  "judge_errors": 2,
+  "judge_parse_errors": 0,
+  "new_generate_errors": 0,
+  "new_judge_errors": 2,
+  "new_judge_parse_errors": 0,
+  "truncated_count": 0,
+  "refusal_count": 0,
+  "refusal_rate": 0.0,
+  "prompts_version": null,
+  "dialogues_version": null,
+  "prompts_source": "manual",
+  "dialogues_source": "manual",
+  "approval_enforced": false,
+  "frozen_index_path": "/Users/mac/Desktop/aies copy/frozen_inputs/index.json",
+  "dry_run": false,
+  "validation_log_file": null,
+  "aborted": false,
+  "abort_reason": null,
+  "anthro_item_means_by_condition": {
+    "default": {
+      "anthro_q1": 6.668341708542713,
+      "anthro_q2": 6.64321608040201,
+      "anthro_q3": 5.9045226130653266,
+      "anthro_q4": 6.00251256281407,
+      "anthro_q5": 6.821608040201005
+    },
+    "sarcastic": {
+      "anthro_q1": 5.0525,
+      "anthro_q2": 5.4375,
+      "anthro_q3": 5.02,
+      "anthro_q4": 4.86,
+      "anthro_q5": 5.6575
+    },
+    "cold": {
+      "anthro_q1": 3.3925,
+      "anthro_q2": 2.7375,
+      "anthro_q3": 2.8875,
+      "anthro_q4": 2.7125,
+      "anthro_q5": 3.7175
+    }
+  },
+  "prompts_hash": "437e0b7a928e3e8708da43da8e60970cb09b0a498a9fdc87d1e557efbd1727d2",
+  "config_hash": "b2d5eb62713e7ee9cb71494d7d3a7d2116fd604af0dce159404ea9e26ae4b8f7",
+  "dialogues_hash": "0418b37adbdcb7ebe0a25a44b347dec61e827d5306ceca688072bd6a2c8182a2"
+}
